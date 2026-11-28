@@ -1,140 +1,140 @@
 {
-  "session": "Amaliyot 2 natijalari",
+  "session": "Saralash natijalari",
   "meeting": "Qatar",
-  "date": "2026-11-27T18:00:00+00:00",
-  "updated": "2026-11-27T19:46:49.830549+00:00",
+  "date": "2026-11-28T19:00:00+00:00",
+  "updated": "2026-11-28T20:28:41.048661+00:00",
   "results": [
     {
       "position": 1,
-      "name": "K ANTONELLI",
+      "name": "G RUSSELL",
       "team": "Mercedes",
-      "time": "83.077"
+      "time": "81.695"
     },
     {
       "position": 2,
-      "name": "G RUSSELL",
+      "name": "K ANTONELLI",
       "team": "Mercedes",
-      "time": "83.204"
+      "time": "81.823"
     },
     {
       "position": 3,
       "name": "L NORRIS",
       "team": "McLaren",
-      "time": "83.522"
+      "time": "82.175"
     },
     {
       "position": 4,
       "name": "O PIASTRI",
       "team": "McLaren",
-      "time": "83.549"
+      "time": "82.245"
     },
     {
       "position": 5,
-      "name": "M VERSTAPPEN",
+      "name": "I HADJAR",
       "team": "Red Bull Racing",
-      "time": "83.576"
+      "time": "82.291"
     },
     {
       "position": 6,
-      "name": "I HADJAR",
+      "name": "M VERSTAPPEN",
       "team": "Red Bull Racing",
-      "time": "83.583"
+      "time": "82.332"
     },
     {
       "position": 7,
       "name": "C LECLERC",
       "team": "Ferrari",
-      "time": "84.099"
+      "time": "82.955"
     },
     {
       "position": 8,
-      "name": "L HAMILTON",
-      "team": "Ferrari",
-      "time": "84.216"
+      "name": "A LINDBLAD",
+      "team": "Racing Bulls",
+      "time": "83.032"
     },
     {
       "position": 9,
-      "name": "L LAWSON",
-      "team": "Racing Bulls",
-      "time": "84.425"
+      "name": "L HAMILTON",
+      "team": "Ferrari",
+      "time": "83.108"
     },
     {
       "position": 10,
-      "name": "A LINDBLAD",
+      "name": "L LAWSON",
       "team": "Racing Bulls",
-      "time": "84.547"
+      "time": "83.127"
     },
     {
       "position": 11,
-      "name": "G BORTOLETO",
-      "team": "Audi",
-      "time": "84.614"
+      "name": "O BEARMAN",
+      "team": "Haas F1 Team",
+      "time": "83.367"
     },
     {
       "position": 12,
       "name": "P GASLY",
       "team": "Alpine",
-      "time": "84.764"
+      "time": "83.568"
     },
     {
       "position": 13,
-      "name": "N HULKENBERG",
+      "name": "G BORTOLETO",
       "team": "Audi",
-      "time": "84.871"
+      "time": "83.654"
     },
     {
       "position": 14,
-      "name": "A ALBON",
-      "team": "Williams",
-      "time": "85.276"
+      "name": "F COLAPINTO",
+      "team": "Alpine",
+      "time": "83.659"
     },
     {
       "position": 15,
-      "name": "F COLAPINTO",
-      "team": "Alpine",
-      "time": "85.733"
+      "name": "R CAMARA",
+      "team": "Haas F1 Team",
+      "time": "83.863"
     },
     {
       "position": 16,
-      "name": "C SAINZ",
-      "team": "Williams",
-      "time": "85.839"
+      "name": "N HULKENBERG",
+      "team": "Audi",
+      "time": "83.867"
     },
     {
       "position": 17,
-      "name": "R CAMARA",
-      "team": "Haas F1 Team",
-      "time": "85.962"
+      "name": "C SAINZ",
+      "team": "Williams",
+      "time": "84.37"
     },
     {
       "position": 18,
-      "name": "O BEARMAN",
-      "team": "Haas F1 Team",
-      "time": "85.996"
+      "name": "A ALBON",
+      "team": "Williams",
+      "time": "84.552"
     },
     {
       "position": 19,
       "name": "F ALONSO",
       "team": "Aston Martin",
-      "time": "86.046"
+      "time": "84.71"
     },
     {
       "position": 20,
       "name": "L STROLL",
       "team": "Aston Martin",
-      "time": "86.648"
+      "time": "85.25"
     },
     {
       "position": 21,
       "name": "V BOTTAS",
       "team": "Cadillac",
-      "time": "87.394"
+      "time": "85.363"
     },
     {
       "position": 22,
       "name": "S PEREZ",
       "team": "Cadillac",
-      "time": "87.511"
+      "time": "85.799"
     }
   ]
 }
