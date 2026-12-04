@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-04T08:58:54.767970+00:00",
+  "updated_at": "2026-12-04T17:52:31.899080+00:00",
   "videos": [
+    {
+      "id": "8uRld8sRagY",
+      "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
+      "channel": "FORMULA 1",
+      "published": "2026-12-04T15:26:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/8uRld8sRagY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8uRld8sRagY"
+    },
+    {
+      "id": "kpsCW8YQyTA",
+      "title": "F2 Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
+      "channel": "Harrison Turpitt Motorsport",
+      "published": "2026-12-04T12:39:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/kpsCW8YQyTA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kpsCW8YQyTA"
+    },
+    {
+      "id": "9bBbU3NlkH4",
+      "title": "F2 Practice Highlights | 2026 Abu Dhabi Grand Prix",
+      "channel": "Harrison Turpitt Motorsport",
+      "published": "2026-12-04T08:54:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/9bBbU3NlkH4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=9bBbU3NlkH4"
+    },
+    {
+      "id": "FI6TK3vwsDQ",
+      "title": "#CarRacing #Racing #Motorsport #Supercars #StreetRacing #CarShorts #ViralShorts #shorts",
+      "channel": "ApexRush Motors",
+      "published": "2026-12-04T00:58:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/FI6TK3vwsDQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FI6TK3vwsDQ"
+    },
     {
       "id": "U_6fFyTLSHk",
       "title": "The Downfall and Resurgence of Oscar Piastri",
@@ -40,14 +72,6 @@
       "published": "2026-12-02T19:03:26Z",
       "thumbnail": "https://i.ytimg.com/vi/_SHmvuDthWg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=_SHmvuDthWg"
-    },
-    {
-      "id": "qoYTsK2K7i0",
-      "title": "Race Highlights l Hockheimring l CMRSC Formula One World Championship 2026",
-      "channel": "Caribbean Motor Racing Sim Club",
-      "published": "2026-12-02T18:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/qoYTsK2K7i0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qoYTsK2K7i0"
     },
     {
       "id": "nT_hpK5djMo",
@@ -122,14 +146,6 @@
       "url": "https://www.youtube.com/watch?v=QqndaRmN8pY"
     },
     {
-      "id": "MEqj-0Cp4WA",
-      "title": "LIVE 🔴 | F1 - 2026 QATAR GP | RACE | Timing &amp; Commentary with SIM Footage",
-      "channel": "RICHIGAMME",
-      "published": "2026-11-29T21:45:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/MEqj-0Cp4WA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MEqj-0Cp4WA"
-    },
-    {
       "id": "G_FfByX4QBI",
       "title": "Race Highlights | 2026 Qatar Grand Prix",
       "channel": "FORMULA 1",
@@ -176,22 +192,6 @@
       "published": "2026-11-28T10:48:38Z",
       "thumbnail": "https://i.ytimg.com/vi/w7KACTLO2XU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=w7KACTLO2XU"
-    },
-    {
-      "id": "ya_Gbpv6cug",
-      "title": "Ranking F1 2018 Biggest Crashes! 😬",
-      "channel": "Formula Ranks",
-      "published": "2026-11-27T19:51:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/ya_Gbpv6cug/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ya_Gbpv6cug"
-    },
-    {
-      "id": "fwDTjB54D5c",
-      "title": "Max vs Hamilton Got PERSONAL Again 💀",
-      "channel": "Sector Nine",
-      "published": "2026-11-27T18:35:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/fwDTjB54D5c/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=fwDTjB54D5c"
     }
   ]
 }
