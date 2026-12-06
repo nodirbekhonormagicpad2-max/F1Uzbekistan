@@ -2,7 +2,7 @@
   "session": "Poyga natijalari",
   "meeting": "United Arab Emirates",
   "date": "2026-12-06T15:00:00+00:00",
-  "updated": "2026-12-06T17:29:55.285773+00:00",
+  "updated": "2026-12-06T23:36:00.600001+00:00",
   "results": [
     {
       "position": 1,
@@ -24,15 +24,15 @@
     },
     {
       "position": 4,
-      "name": "L NORRIS",
-      "team": "McLaren",
-      "time": "5265.425"
-    },
-    {
-      "position": 5,
       "name": "G RUSSELL",
       "team": "Mercedes",
       "time": "5266.168"
+    },
+    {
+      "position": 5,
+      "name": "L NORRIS",
+      "team": "McLaren",
+      "time": "5270.425"
     },
     {
       "position": 6,
