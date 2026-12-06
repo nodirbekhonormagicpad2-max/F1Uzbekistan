@@ -1,140 +1,122 @@
 {
-  "session": "Saralash natijalari",
+  "session": "Poyga natijalari",
   "meeting": "United Arab Emirates",
-  "date": "2026-12-05T15:00:00+00:00",
-  "updated": "2026-12-05T19:34:07.030747+00:00",
+  "date": "2026-12-06T15:00:00+00:00",
+  "updated": "2026-12-06T17:29:55.285773+00:00",
   "results": [
     {
       "position": 1,
-      "name": "I HADJAR",
+      "name": "M VERSTAPPEN",
       "team": "Red Bull Racing",
-      "time": "83.956"
+      "time": "5256.635"
     },
     {
       "position": 2,
-      "name": "K ANTONELLI",
-      "team": "Mercedes",
-      "time": "84.073"
+      "name": "O PIASTRI",
+      "team": "McLaren",
+      "time": "5258.307"
     },
     {
       "position": 3,
-      "name": "G RUSSELL",
+      "name": "K ANTONELLI",
       "team": "Mercedes",
-      "time": "84.16"
+      "time": "5258.95"
     },
     {
       "position": 4,
-      "name": "M VERSTAPPEN",
-      "team": "Red Bull Racing",
-      "time": "84.164"
+      "name": "L NORRIS",
+      "team": "McLaren",
+      "time": "5265.425"
     },
     {
       "position": 5,
-      "name": "O PIASTRI",
-      "team": "McLaren",
-      "time": "84.222"
+      "name": "G RUSSELL",
+      "team": "Mercedes",
+      "time": "5266.168"
     },
     {
       "position": 6,
       "name": "L HAMILTON",
       "team": "Ferrari",
-      "time": "84.225"
+      "time": "5272.437"
     },
     {
       "position": 7,
-      "name": "L NORRIS",
-      "team": "McLaren",
-      "time": "84.309"
+      "name": "C LECLERC",
+      "team": "Ferrari",
+      "time": "5273.685"
     },
     {
       "position": 8,
-      "name": "C LECLERC",
-      "team": "Ferrari",
-      "time": "84.39"
+      "name": "I HADJAR",
+      "team": "Red Bull Racing",
+      "time": "5280.407"
     },
     {
       "position": 9,
-      "name": "A LINDBLAD",
-      "team": "Racing Bulls",
-      "time": "84.713"
+      "name": "P GASLY",
+      "team": "Alpine",
+      "time": "5331.078"
     },
     {
       "position": 10,
-      "name": "L LAWSON",
-      "team": "Racing Bulls",
-      "time": "85.053"
+      "name": "O BEARMAN",
+      "team": "Haas F1 Team",
+      "time": "5339.809"
     },
     {
       "position": 11,
-      "name": "P GASLY",
+      "name": "F COLAPINTO",
       "team": "Alpine",
-      "time": "85.169"
+      "time": "5342.001"
     },
     {
       "position": 12,
       "name": "N HULKENBERG",
       "team": "Audi",
-      "time": "85.21"
+      "time": "5342.945"
     },
     {
       "position": 13,
-      "name": "F COLAPINTO",
-      "team": "Alpine",
-      "time": "85.32"
+      "name": "L LAWSON",
+      "team": "Racing Bulls",
+      "time": "5343.487"
     },
     {
       "position": 14,
-      "name": "O BEARMAN",
-      "team": "Haas F1 Team",
-      "time": "85.548"
+      "name": "C SAINZ",
+      "team": "Williams",
+      "time": "+1 LAP"
     },
     {
       "position": 15,
-      "name": "C SAINZ",
-      "team": "Williams",
-      "time": "85.801"
+      "name": "R CAMARA",
+      "team": "Haas F1 Team",
+      "time": "+1 LAP"
     },
     {
       "position": 16,
-      "name": "G BORTOLETO",
-      "team": "Audi",
-      "time": "85.476"
+      "name": "F ALONSO",
+      "team": "Aston Martin",
+      "time": "+1 LAP"
     },
     {
       "position": 17,
       "name": "A ALBON",
       "team": "Williams",
-      "time": "86.102"
+      "time": "+1 LAP"
     },
     {
       "position": 18,
-      "name": "R CAMARA",
-      "team": "Haas F1 Team",
-      "time": "86.458"
+      "name": "L STROLL",
+      "team": "Aston Martin",
+      "time": "+1 LAP"
     },
     {
       "position": 19,
-      "name": "F ALONSO",
-      "team": "Aston Martin",
-      "time": "86.513"
-    },
-    {
-      "position": 20,
-      "name": "L STROLL",
-      "team": "Aston Martin",
-      "time": "86.81"
-    },
-    {
-      "position": 21,
-      "name": "V BOTTAS",
-      "team": "Cadillac",
-      "time": "86.851"
-    },
-    {
-      "position": 22,
       "name": "S PEREZ",
       "team": "Cadillac",
-      "time": "86.994"
+      "time": "+2 LAPS"
     }
   ]
 }
