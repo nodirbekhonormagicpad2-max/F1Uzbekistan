@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-06T22:40:57.232856+00:00",
+  "updated_at": "2026-12-07T04:05:22.808082+00:00",
   "videos": [
+    {
+      "id": "t28LgpqpmKY",
+      "title": "Analyzing Max Verstappen&#39;s Masterclass Overtakes &amp; Strategy",
+      "channel": "TwinFormula1",
+      "published": "2026-12-07T01:15:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/t28LgpqpmKY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=t28LgpqpmKY"
+    },
+    {
+      "id": "RoYIgFfw7nU",
+      "title": "Wheel To Wheel F1 Battle!💀#F1Racing#WheelToWheel #F1Battle#CrazyOvertaking #Formula1#ytshorts#viral",
+      "channel": "Turbo Transform official ",
+      "published": "2026-12-07T00:44:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/RoYIgFfw7nU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RoYIgFfw7nU"
+    },
+    {
+      "id": "eEI_AB-jj60",
+      "title": "Max Verstappen on Key Overtakes and Turn 12 Strategy",
+      "channel": "TwinFormula1",
+      "published": "2026-12-07T00:20:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/eEI_AB-jj60/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eEI_AB-jj60"
+    },
+    {
+      "id": "slLUzJHM7vg",
+      "title": "The INCREDIBLE Double Overtake F1 Forgot to Show! 😳",
+      "channel": "Wrap It Up",
+      "published": "2026-12-07T00:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/slLUzJHM7vg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=slLUzJHM7vg"
+    },
+    {
+      "id": "SoE-tsUeWNY",
+      "title": "Max Verstappen Wins the Final Race of 2026! #formula1 #f1",
+      "channel": "Formula Focus Racing",
+      "published": "2026-12-06T23:30:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/SoE-tsUeWNY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SoE-tsUeWNY"
+    },
     {
       "id": "m0Ct0uXe0uc",
       "title": "How Did One Mistake Cause This Massive Crash?",
@@ -24,6 +64,14 @@
       "published": "2026-12-06T18:00:38Z",
       "thumbnail": "https://i.ytimg.com/vi/msf4osZogEU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=msf4osZogEU"
+    },
+    {
+      "id": "MyFpZJxmzM4",
+      "title": "F1 Extended Highlights: Abu Dhabi Grand Prix",
+      "channel": "TSN",
+      "published": "2026-12-06T16:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/MyFpZJxmzM4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=MyFpZJxmzM4"
     },
     {
       "id": "TOpJguVAmdI",
@@ -50,14 +98,6 @@
       "url": "https://www.youtube.com/watch?v=0mn4fp1E0GM"
     },
     {
-      "id": "XsNTY7d21pc",
-      "title": "Race Highlights | 2026 Abu Dhabi Grand Prix | Formula1 Highlights",
-      "channel": "روتينات بنت الدوار ",
-      "published": "2026-12-06T14:22:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/XsNTY7d21pc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=XsNTY7d21pc"
-    },
-    {
       "id": "3-h0kcJTW_o",
       "title": "WATCH LIVE | Abu Dhabi Grand Prix 2026 | F1 Race LIVE | Formula 1 Season Finale | Yas Marina Circuit",
       "channel": "The Daily Guardian",
@@ -66,28 +106,20 @@
       "url": "https://www.youtube.com/watch?v=3-h0kcJTW_o"
     },
     {
-      "id": "HtNPoRyPuxA",
-      "title": "Race Highlights | 2026 Abu Dhabi Grand Prix | F1 Highlights",
-      "channel": "روتينات بنت الدوار ",
-      "published": "2026-12-06T13:57:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/HtNPoRyPuxA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=HtNPoRyPuxA"
-    },
-    {
-      "id": "0Tp4x_ih-8Q",
-      "title": "F1 Race Highlights | 2026 Abu Dhabi Grand Prix",
-      "channel": "روتينات بنت الدوار ",
-      "published": "2026-12-06T13:38:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/0Tp4x_ih-8Q/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=0Tp4x_ih-8Q"
-    },
-    {
       "id": "cfjWG6HFmSM",
       "title": "F1 Race Highlights | 2026 Abu Dhabi Grand Prix | F1 Highlights",
       "channel": "روتينات بنت الدوار ",
       "published": "2026-12-06T13:22:05Z",
       "thumbnail": "https://i.ytimg.com/vi/cfjWG6HFmSM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=cfjWG6HFmSM"
+    },
+    {
+      "id": "UWM8WvtjiYU",
+      "title": "F2 Feature Race Highlights | 2026 Abu Dhabi Grand Prix",
+      "channel": "FORMULA 1",
+      "published": "2026-12-06T13:10:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/UWM8WvtjiYU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UWM8WvtjiYU"
     },
     {
       "id": "ur2h-B07lgk",
@@ -122,22 +154,6 @@
       "url": "https://www.youtube.com/watch?v=kQZ2dmGOgfo"
     },
     {
-      "id": "XzQBsr0nvjo",
-      "title": "Elon Musk Fires Back at Hamilton, Calling Him &quot;The Hypocrite&quot; #formula1 #f1",
-      "channel": "Formula Focus Racing",
-      "published": "2026-12-06T07:30:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/XzQBsr0nvjo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=XzQBsr0nvjo"
-    },
-    {
-      "id": "eprVXDdRBYA",
-      "title": "Top 5 F1 Overtakes of 2026… #1 Has No Seat 😳",
-      "channel": "DarkRanker67",
-      "published": "2026-12-06T07:12:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/eprVXDdRBYA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=eprVXDdRBYA"
-    },
-    {
       "id": "ucL-YfMuVNU",
       "title": "He Cried on His Debut… Now He Beat Max to Pole 🥹 Isack Hadjar&#39;s First F1 Pole #F1",
       "channel": "Apex Daily Racing",
@@ -154,6 +170,14 @@
       "url": "https://www.youtube.com/watch?v=3vhXRYaKuoI"
     },
     {
+      "id": "x9VBV_I2hpQ",
+      "title": "🔴 LIVE: F1 ABU DHABI GRAND PRIX | QUALIFYING (Q1, Q2 &amp; Q3) 🇦🇪🏁Live Timing &amp; Commentary | KWG TV",
+      "channel": "KWG TV",
+      "published": "2026-12-05T18:06:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/x9VBV_I2hpQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=x9VBV_I2hpQ"
+    },
+    {
       "id": "hd25VKlL2C8",
       "title": "Abu Dhabi Grand Prix qualifying: Hadjar&#39;s first pole",
       "channel": "The Ink Desk",
@@ -168,30 +192,6 @@
       "published": "2026-12-05T17:53:51Z",
       "thumbnail": "https://i.ytimg.com/vi/7blP3njKjfM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7blP3njKjfM"
-    },
-    {
-      "id": "iLHjk_pXYHI",
-      "title": "Isack Hadjar Maiden F1 Pole Position | Abu Dhabi GP Qualifying Highlights",
-      "channel": "Dosy Sports",
-      "published": "2026-12-05T16:50:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/iLHjk_pXYHI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=iLHjk_pXYHI"
-    },
-    {
-      "id": "Nb82g0Vqwnc",
-      "title": "F1 Qualifying Press Conference - Abu Dhabi GP | Isack Hadjar, Kimi Antonelli, George Russell",
-      "channel": "F1 Press Conference",
-      "published": "2026-12-05T16:05:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/Nb82g0Vqwnc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Nb82g0Vqwnc"
-    },
-    {
-      "id": "Yt9DqWblRU0",
-      "title": "🟡 QUALIFYING HIGHLIGHTS CHART F1 2026 ABU DHABI GP #abudhabigp #highlights #qualifying #f12026",
-      "channel": "izquierdoF1",
-      "published": "2026-12-05T15:57:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/Yt9DqWblRU0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Yt9DqWblRU0"
     }
   ]
 }
