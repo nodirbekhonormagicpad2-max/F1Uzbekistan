@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T05:25:49.032050+00:00",
+  "updated_at": "2026-12-12T20:58:30.120781+00:00",
   "videos": [
+    {
+      "id": "jCke32e0_Wk",
+      "title": "Max Verstappen Pushes Red Bull to the LIMIT at Bahrain | F1 26",
+      "channel": "Insane Play",
+      "published": "2026-12-12T08:30:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/jCke32e0_Wk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jCke32e0_Wk"
+    },
     {
       "id": "qxbtA2hGcSI",
       "title": "F1 2026 🔥 THE BEST MOMENTS OF THE YEAR! 🏎️",
@@ -24,14 +32,6 @@
       "published": "2026-12-11T01:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/NoMyn71lhTo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=NoMyn71lhTo"
-    },
-    {
-      "id": "49Wvo2YASNM",
-      "title": "What Nearly Ended Massa’s Career?",
-      "channel": "ApexRush",
-      "published": "2026-12-10T22:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/49Wvo2YASNM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=49Wvo2YASNM"
     },
     {
       "id": "ghKZMOVoqW0",
@@ -114,14 +114,6 @@
       "url": "https://www.youtube.com/watch?v=LRkncdPXkcw"
     },
     {
-      "id": "PBJM-F0ILsc",
-      "title": "F1 Race Press Conference - Abu Dhabi GP | Max Verstappen, Oscar Piastri, Kimi Antonelli",
-      "channel": "F1 Press Conference",
-      "published": "2026-12-06T16:16:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/PBJM-F0ILsc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=PBJM-F0ILsc"
-    },
-    {
       "id": "MyFpZJxmzM4",
       "title": "F1 Extended Highlights: Abu Dhabi Grand Prix",
       "channel": "TSN",
@@ -168,14 +160,6 @@
       "published": "2026-12-06T00:47:34Z",
       "thumbnail": "https://i.ytimg.com/vi/wJ4M9ATw4ac/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wJ4M9ATw4ac"
-    },
-    {
-      "id": "wiZwQTeiMmQ",
-      "title": "Mark Webber&#39;s wildest moments caught on camera 🎥 #f1 #crash #racing #viral",
-      "channel": "Oversteer Chaos",
-      "published": "2026-12-05T14:55:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/wiZwQTeiMmQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wiZwQTeiMmQ"
     }
   ]
 }
