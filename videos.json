@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:58:30.120781+00:00",
+  "updated_at": "2026-12-13T09:03:36.114458+00:00",
   "videos": [
     {
       "id": "jCke32e0_Wk",
@@ -40,6 +40,14 @@
       "published": "2026-12-10T11:00:19Z",
       "thumbnail": "https://i.ytimg.com/vi/ghKZMOVoqW0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ghKZMOVoqW0"
+    },
+    {
+      "id": "S1d7T9VDWDs",
+      "title": "George Russell Tried to Outsmart the FIA 💀",
+      "channel": "Sector Nine",
+      "published": "2026-12-10T06:14:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/S1d7T9VDWDs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=S1d7T9VDWDs"
     },
     {
       "id": "I8f9yzSlDeM",
@@ -152,14 +160,6 @@
       "published": "2026-12-06T10:33:25Z",
       "thumbnail": "https://i.ytimg.com/vi/XJRqmyr2jS0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=XJRqmyr2jS0"
-    },
-    {
-      "id": "wJ4M9ATw4ac",
-      "title": "INSANE Motorsport Crashes! #F1 #f1 #motogp #nascar #racing #motorsport #sports #viral #trending #ral",
-      "channel": "The Sports Show",
-      "published": "2026-12-06T00:47:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/wJ4M9ATw4ac/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wJ4M9ATw4ac"
     }
   ]
 }
