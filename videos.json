@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:04:13.584298+00:00",
+  "updated_at": "2026-12-17T11:51:32.784556+00:00",
   "videos": [
     {
       "id": "vyMGmSgrYQc",
@@ -8,14 +8,6 @@
       "published": "2026-12-17T02:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/vyMGmSgrYQc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=vyMGmSgrYQc"
-    },
-    {
-      "id": "8JeWD3ONIYU",
-      "title": "How Much Did These Haas Crashes Cost 💸 #F1",
-      "channel": "CHEQUERED PAST",
-      "published": "2026-12-17T01:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/8JeWD3ONIYU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8JeWD3ONIYU"
     },
     {
       "id": "0XXRcXKJU-s",
@@ -136,22 +128,6 @@
       "published": "2026-12-11T01:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/NoMyn71lhTo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=NoMyn71lhTo"
-    },
-    {
-      "id": "ghKZMOVoqW0",
-      "title": "Pink Alpine Shines Under The Lights! | F1 Speed Hub #Shorts",
-      "channel": "F1 Speed Hub",
-      "published": "2026-12-10T11:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/ghKZMOVoqW0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ghKZMOVoqW0"
-    },
-    {
-      "id": "S1d7T9VDWDs",
-      "title": "George Russell Tried to Outsmart the FIA 💀",
-      "channel": "Sector Nine",
-      "published": "2026-12-10T06:14:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/S1d7T9VDWDs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=S1d7T9VDWDs"
     }
   ]
 }
