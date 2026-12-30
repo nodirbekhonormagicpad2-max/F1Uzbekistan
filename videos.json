@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:26:57.932104+00:00",
+  "updated_at": "2026-12-30T22:21:13.231389+00:00",
   "videos": [
     {
       "id": "jXp-enb2Q1U",
@@ -24,14 +24,6 @@
       "published": "2026-12-29T04:57:50Z",
       "thumbnail": "https://i.ytimg.com/vi/tkLeN5MkQ1I/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=tkLeN5MkQ1I"
-    },
-    {
-      "id": "D_CdhBwOkk4",
-      "title": "F1 2015 core parte 2 🏎️💥",
-      "channel": "TheRacing",
-      "published": "2026-12-28T13:33:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/D_CdhBwOkk4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=D_CdhBwOkk4"
     },
     {
       "id": "g0I3VYQVOdg",
@@ -120,14 +112,6 @@
       "published": "2026-12-24T06:24:44Z",
       "thumbnail": "https://i.ytimg.com/vi/hStPusae1_4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=hStPusae1_4"
-    },
-    {
-      "id": "rEm-Sp54VG0",
-      "title": "Top 5 F1 Crashes of 2023",
-      "channel": "Check Engine F1",
-      "published": "2026-12-23T21:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/rEm-Sp54VG0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=rEm-Sp54VG0"
     }
   ]
 }
