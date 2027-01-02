@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:37:12.837942+00:00",
+  "updated_at": "2027-01-02T02:28:44.565621+00:00",
   "videos": [
     {
       "id": "SoMopHSnzEM",
@@ -136,6 +136,14 @@
       "published": "2026-12-26T14:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/XhPyBdZK7L4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=XhPyBdZK7L4"
+    },
+    {
+      "id": "giQJHKc5LZY",
+      "title": "Why F1 Banned Party Mode (Then Got Its Fastest Lap Ever)",
+      "channel": "The Second Grid",
+      "published": "2026-12-26T13:05:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/giQJHKc5LZY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=giQJHKc5LZY"
     },
     {
       "id": "hEgDfc7uYmQ",
